@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MiAntivirus: descarga gratis para Windows</title>
 <meta name="description" content="Revisa tu PC y tu móvil Android en busca de virus. Gratis y en español. Trabaja junto a tu antivirus.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="MiAntivirus: descarga gratis para Windows">
+<meta property="og:description" content="Revisa tu PC y tu móvil Android en busca de virus. Trabaja junto a tu antivirus.">
+<meta property="og:image" content="https://miantivirus-app.github.io/pantalla.png">
 <link rel="icon" href="MiAntivirus.ico">
 <style>
 :root{--noche:#211d42;--tinta:#232240;--suave:#5c5a78;--fondo:#f6f7fc;--menta:#14805c;--violeta:#6a4fcf;--linea:#dfe0ee}
@@ -47,7 +52,7 @@ footer{margin-top:64px;padding:28px 0 44px;color:var(--suave);font-size:15px;bor
   <h1>Revisa tu PC y tu móvil en busca de virus</h1>
   <p>Un programa gratis y en español que trabaja junto a tu antivirus. Te explica lo que encuentra y nunca borra nada sin preguntarte.</p>
   <a class="boton" href="https://github.com/miantivirus-app/miantivirus-app.github.io/releases/latest/download/Instalar-MiAntivirus.exe">Descargar para Windows</a>
-  <p class="dato">Versión 2.9.0, 27 MB. Para Windows 10 y 11 de 64 bits.</p>
+  <p class="dato">Versión 2.10.0, 27 MB. Para Windows 10 y 11 de 64 bits.</p>
   <img class="foto" src="pantalla.png" width="1140" height="700" alt="Ventana de MiAntivirus con tres análisis: rápido, intermedio y completo">
 </div></header>
 
@@ -60,6 +65,9 @@ footer{margin-top:64px;padding:28px 0 44px;color:var(--suave);font-size:15px;bor
     <div><h3>Busca lo escondido</h3><p>Tareas y procesos ocultos, archivos de Windows cambiados y programas disfrazados.</p></div>
     <div><h3>Móviles Android</h3><p>Conéctalo por USB para buscar apps espía y las que llenan la pantalla de anuncios.</p></div>
     <div><h3>Banco de virus al día</h3><p>Más de 120.000 virus conocidos. Se descarga firmado y se comprueba antes de usarlo.</p></div>
+    <div><h3>Comprobar una web</h3><p>Pega un enlace raro y mira si está entre más de 370.000 páginas falsas, sin abrirlo.</p></div>
+    <div><h3>Diagnóstico y red</h3><p>Fallos de Windows, programas sin actualizar y equipos conectados a tu Wi-Fi.</p></div>
+    <div><h3>Ayuda a distancia</h3><p>Abre Asistencia rápida, de Microsoft, y te dice qué programas pueden entrar en tu PC.</p></div>
     <div><h3>Cuarentena</h3><p>Aparta los archivos peligrosos y permite recuperarlos si te equivocas.</p></div>
     <div><h3>Tu privacidad</h3><p>No envía tus archivos a ningún sitio. Solo descarga sus listas y sus actualizaciones.</p></div>
   </div></section>
@@ -67,13 +75,14 @@ footer{margin-top:64px;padding:28px 0 44px;color:var(--suave);font-size:15px;bor
   <section><h2>Cómo instalarlo</h2>
   <ol>
     <li>Descarga el instalador con el botón de arriba.</li>
-    <li>Comprueba que es el auténtico. Abre PowerShell en la carpeta de descargas y escribe <code>Get-FileHash .\Instalar-MiAntivirus.exe</code>. Debe salir:<br><code>C2BF6F16C024A0565441318A6D639E37E051CECD279A7F032FECF94E6260B007</code></li>
+    <li>Comprueba que es el auténtico. Abre PowerShell en la carpeta de descargas y escribe <code>Get-FileHash .\Instalar-MiAntivirus.exe</code>. Debe salir:<br><code>DB4A9FFFEF9D16103FABB8666D14F27230F22FB00F868B060A7C4350E130C547</code></li>
     <li>Ábrelo, lee la advertencia y acéptala para instalar.</li>
   </ol></section>
 
   <section><h2>Preguntas</h2>
     <details><summary>Windows dice que el editor es desconocido. ¿Por qué?</summary><p>El instalador no tiene el certificado de pago que usan las empresas. Continúa solo si lo has descargado de esta página y el número del paso 2 coincide. Si no coincide, bórralo.</p></details>
     <details><summary>Mi antivirus lo bloquea. ¿Qué hago?</summary><p>No apagues tu antivirus. No lo instales y avísanos para revisarlo.</p></details>
+    <details><summary>¿Necesita otros programas?</summary><p>No para revisar el PC. Para un Android descarga la herramienta oficial de Google, y para compartir pantalla necesitas Asistencia rápida, gratis en Microsoft Store.</p></details>
     <details><summary>¿Funciona con iPhone?</summary><p>Muy poco. Apple no deja mirar dentro del teléfono, así que solo revisa la copia de seguridad guardada en el PC.</p></details>
     <details><summary>¿Cómo se quita?</summary><p>Desde Configuración > Desinstalar MiAntivirus, o desde las aplicaciones de Windows.</p></details>
   </section>
