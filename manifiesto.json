@@ -1,25 +1,29 @@
 ﻿{
-    "version":  "2.9.0",
+    "version":  "2.10.0",
     "archivos":  [
+                     {
+                         "nombre":  "Actualizar.ps1",
+                         "sha256":  "B1054E5A96026B755BED4F4DD97401552F8A341B46B8445350B473D6D10B83D3"
+                     },
                      {
                          "nombre":  "AppsEspia.txt",
                          "sha256":  "52480C332A2FA7D7D5426273B4B9856260546A329C6A96D2B65BCC0A875C3E45"
                      },
                      {
                          "nombre":  "AVISO.txt",
-                         "sha256":  "CEBA09D29F7625274D6A68ACF34043C950883E987880F2D5D3544A6ECCAF3A79"
+                         "sha256":  "704B2949DBEE73FC3ABA44CA491486DEFBBC05A019E569B9D5E1E48832B69738"
                      },
                      {
                          "nombre":  "Banco.ps1",
-                         "sha256":  "F34F5508D49027B2AA64277A125B2F633F4B48233E8BC74AC7E6A4A2D7A3E19E"
+                         "sha256":  "6B6F9154EFD72039D2D530D4EC0C8069C6C88AF4C8CB187873D8377349D1A1C2"
                      },
                      {
                          "nombre":  "Comun.ps1",
-                         "sha256":  "BD218483F1470313AC57162BC4DADB977E815C9A1E1736A661F53AEC3D2ADEE8"
+                         "sha256":  "F699D5F4DBB8E09838536C3EFF036CDA8911358D3109E476A37A36AED6355304"
                      },
                      {
                          "nombre":  "Consumo.ps1",
-                         "sha256":  "1F3E4E6134F36817DB8F3566F37635F3566C2CA899481A92F132108C7C615482"
+                         "sha256":  "2EA71DC2125CC181DADBC51B3E0FF3DF34D52E5D22AA6F7EB3D339FA76AC9061"
                      },
                      {
                          "nombre":  "Controladores.txt",
@@ -31,7 +35,7 @@
                      },
                      {
                          "nombre":  "Diagnostico.ps1",
-                         "sha256":  "DA8EEBFBE082F8FCB32A88C91BAD9FEA5CBAA8E82FAE18B6358CC71B7F7C4D46"
+                         "sha256":  "6FE42511D781AAB96CBFF0D8B4E5F4AD3A2CB20D9A1F72514A735DBFD8181530"
                      },
                      {
                          "nombre":  "Fabricantes.txt",
@@ -47,15 +51,15 @@
                      },
                      {
                          "nombre":  "Interfaz.ps1",
-                         "sha256":  "47B1873BF8C467A68B101611E41B782C4EA252B1B9AFF64832EABEE88317E53A"
+                         "sha256":  "65A7F763629D7D8065678EAAE6F8A30E0E4A20459A72135C4176AB49F9C6A0AD"
                      },
                      {
                          "nombre":  "LICENCIAS.txt",
-                         "sha256":  "0611D90D972FB35FCAE6D96563C1A29674468B91177B76B7A389D92983A55652"
+                         "sha256":  "6BE502791E01629BD72C5EB52D8D284F755B9D7124B9E2CD644D35FD9906E431"
                      },
                      {
                          "nombre":  "MiAntivirus.exe",
-                         "sha256":  "9064AF70EC01549F1320C1F5581A89F702660ACBEA62FC92746D21A95F79D624"
+                         "sha256":  "71487D0F0093946D6EDAE6C3B14684ABCAE6D9A8E7E93495C151DFC936A0727B"
                      },
                      {
                          "nombre":  "MiAntivirus.ico",
@@ -63,27 +67,31 @@
                      },
                      {
                          "nombre":  "MiAntivirus.ps1",
-                         "sha256":  "AAF20C618B6E294BAB159A51ABD3A97A8E8B4E1216BEB57CBF0D0D3A7BF3E1DE"
+                         "sha256":  "2DE2F545A414B2B942E0F09642BB4487EB06910696FF8EC5B8BEE162534D5B3D"
                      },
                      {
                          "nombre":  "Movil.ps1",
-                         "sha256":  "2B949413A36C4167BD68A7ABC7EFFC702E57002D39AC352E731557168B83E404"
+                         "sha256":  "3AEB54F59AA67C9724CABBB5E209F9B9323D6EE1B69F588C90FC92ED2D1EA4B8"
                      },
                      {
                          "nombre":  "Red.ps1",
-                         "sha256":  "4904C825AD7F9C11A23AFFBB7C0642E8F9E0798DA30270AD6045482F557A0441"
+                         "sha256":  "0E72E17AB2A98498C0A6D1F84AE468C3DEC76896B226222F46E9D1CAE7BF20BB"
                      },
                      {
                          "nombre":  "Reglas.ps1",
-                         "sha256":  "3F14F85836CBAFEE3CE4BFD6ED84711B66C81B3C265C6C8EEAF0B93A51800E88"
+                         "sha256":  "67ED687EFE740D146C4294A7EDE13E6F6E218CBC5A267250700F5ADC32C88F37"
+                     },
+                     {
+                         "nombre":  "Reparar.ps1",
+                         "sha256":  "82049C6187F9E150E6EA2C997E71EB6B2AD330FE054621C1E494C11739364FFB"
                      },
                      {
                          "nombre":  "Revisiones.ps1",
-                         "sha256":  "4C6F0E3C345A4151DE3434F1EE4DE5BDC067643A819392B1170F98E49245022A"
+                         "sha256":  "17BAC7B31DB72526E7CD5573F2C3E1E6EC579F6F545918A9E4C07214BDDE1F0D"
                      },
                      {
                          "nombre":  "Vigilar.ps1",
-                         "sha256":  "884CE490DCEDF104075082E2486FC3430775162864D9D70F2348392425ADBD9C"
+                         "sha256":  "6699A884DFC00996C97F20896A312FFD3A0F3F4FEF5BFF312C036BC3347A8D05"
                      },
                      {
                          "nombre":  "yr.exe",
