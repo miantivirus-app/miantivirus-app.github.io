@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiAntivirus: descarga gratis para Windows</title>
+<meta name="description" content="Revisa tu PC y tu móvil Android en busca de virus. Gratis y en español. Trabaja junto a tu antivirus.">
+<link rel="icon" href="MiAntivirus.ico">
+<style>
+:root{--noche:#211d42;--tinta:#232240;--suave:#5c5a78;--fondo:#f6f7fc;--menta:#14805c;--violeta:#6a4fcf;--linea:#dfe0ee}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 "Segoe UI",system-ui,sans-serif;color:var(--tinta);background:var(--fondo)}
+.caja{max-width:1040px;margin:0 auto;padding:0 24px}
+header{background:var(--noche);color:#fff;padding:56px 0 0;overflow:hidden}
+header .marca{display:flex;align-items:center;gap:12px;font-weight:600;font-size:19px}
+header .marca img{width:34px;height:34px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.12;margin:32px 0 16px;max-width:17ch;text-wrap:balance}
+header p{color:#d3d0ea;max-width:56ch;margin:0 0 28px;font-size:19px}
+.boton{display:inline-block;background:#2fbf8f;color:#0d2b20;font-weight:700;padding:15px 28px;border-radius:10px;text-decoration:none;font-size:18px}
+.boton:hover{background:#4bd3a5}
+.boton:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #f5b942;outline-offset:3px}
+.dato{font-size:15px;color:#bdb9dc;margin:14px 0 40px}
+.dato a{color:#fff}
+.foto{display:block;width:100%;height:auto;border-radius:12px 12px 0 0;box-shadow:0 -4px 40px #0006}
+section{padding:56px 0 0}
+h2{font-size:28px;line-height:1.25;margin:0 0 18px}
+.aviso{background:#fff4d9;border:1px solid #ecd392;border-radius:12px;padding:20px 24px;margin-top:40px}
+.aviso strong{display:block;font-size:18px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:28px 36px}
+.rejilla h3{margin:0 0 4px;font-size:18px}
+.rejilla p{margin:0;color:var(--suave)}
+ol{padding-left:22px;margin:0}
+li{margin-bottom:12px}
+li::marker{color:var(--violeta);font-weight:700}
+code{font:14px/1.5 Consolas,monospace;background:#eceaf8;padding:3px 7px;border-radius:5px;overflow-wrap:anywhere}
+details{border-top:1px solid var(--linea);padding:14px 0}
+details:last-of-type{border-bottom:1px solid var(--linea)}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--suave);margin:8px 0 0}
+a{color:var(--violeta)}
+footer{margin-top:64px;padding:28px 0 44px;color:var(--suave);font-size:15px;border-top:1px solid var(--linea)}
+</style>
+</head>
+<body>
+<header><div class="caja">
+  <div class="marca"><img src="logo.png" alt="">MiAntivirus</div>
+  <h1>Revisa tu PC y tu móvil en busca de virus</h1>
+  <p>Un programa gratis y en español que trabaja junto a tu antivirus. Te explica lo que encuentra y nunca borra nada sin preguntarte.</p>
+  <a class="boton" href="https://github.com/miantivirus-app/miantivirus-app.github.io/releases/latest/download/Instalar-MiAntivirus.exe">Descargar para Windows</a>
+  <p class="dato">Versión 2.9.0, 27 MB. Para Windows 10 y 11 de 64 bits.</p>
+  <img class="foto" src="pantalla.png" width="1140" height="700" alt="Ventana de MiAntivirus con tres análisis: rápido, intermedio y completo">
+</div></header>
+
+<main class="caja">
+  <div class="aviso"><strong>No desinstales tu antivirus</strong>
+  MiAntivirus lo ha creado una persona, no una empresa. Puede fallar, no detecta el 100 % de los virus y no protege en tiempo real. Úsalo como segunda opinión.</div>
+
+  <section><h2>Qué hace</h2><div class="rejilla">
+    <div><h3>Tres análisis</h3><p>Rápido, intermedio y completo, con porcentaje y tiempo restante.</p></div>
+    <div><h3>Busca lo escondido</h3><p>Tareas y procesos ocultos, archivos de Windows cambiados y programas disfrazados.</p></div>
+    <div><h3>Móviles Android</h3><p>Conéctalo por USB para buscar apps espía y las que llenan la pantalla de anuncios.</p></div>
+    <div><h3>Banco de virus al día</h3><p>Más de 120.000 virus conocidos. Se descarga firmado y se comprueba antes de usarlo.</p></div>
+    <div><h3>Cuarentena</h3><p>Aparta los archivos peligrosos y permite recuperarlos si te equivocas.</p></div>
+    <div><h3>Tu privacidad</h3><p>No envía tus archivos a ningún sitio. Solo descarga sus listas y sus actualizaciones.</p></div>
+  </div></section>
+
+  <section><h2>Cómo instalarlo</h2>
+  <ol>
+    <li>Descarga el instalador con el botón de arriba.</li>
+    <li>Comprueba que es el auténtico. Abre PowerShell en la carpeta de descargas y escribe <code>Get-FileHash .\Instalar-MiAntivirus.exe</code>. Debe salir:<br><code>C2BF6F16C024A0565441318A6D639E37E051CECD279A7F032FECF94E6260B007</code></li>
+    <li>Ábrelo, lee la advertencia y acéptala para instalar.</li>
+  </ol></section>
+
+  <section><h2>Preguntas</h2>
+    <details><summary>Windows dice que el editor es desconocido. ¿Por qué?</summary><p>El instalador no tiene el certificado de pago que usan las empresas. Continúa solo si lo has descargado de esta página y el número del paso 2 coincide. Si no coincide, bórralo.</p></details>
+    <details><summary>Mi antivirus lo bloquea. ¿Qué hago?</summary><p>No apagues tu antivirus. No lo instales y avísanos para revisarlo.</p></details>
+    <details><summary>¿Funciona con iPhone?</summary><p>Muy poco. Apple no deja mirar dentro del teléfono, así que solo revisa la copia de seguridad guardada en el PC.</p></details>
+    <details><summary>¿Cómo se quita?</summary><p>Desde Configuración > Desinstalar MiAntivirus, o desde las aplicaciones de Windows.</p></details>
+  </section>
+
+  <section><h2>Ayuda a mejorarlo</h2>
+  <p>¿Has visto un fallo, una falsa alarma o tienes una idea? <a href="https://github.com/miantivirus-app/miantivirus-banco/issues/new/choose">Cuéntalo aquí</a>. Necesitas una cuenta gratis de GitHub. Lo que escribas será público: no pongas datos personales ni subas archivos sospechosos.</p></section>
+</main>
+<footer><div class="caja">Se ofrece tal cual, sin garantía. Usa trabajo de otras personas: <a href="https://github.com/miantivirus-app/miantivirus-banco/blob/main/LICENCIAS.md">autores y licencias</a>.</div></footer>
+</body>
+</html>
