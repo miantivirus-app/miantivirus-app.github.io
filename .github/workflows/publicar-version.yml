@@ -1,0 +1,21 @@
+name: Publicar la versión
+on:
+  push:
+    branches: [entrega]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Crear la entrega
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          v=$(python3 -I -c "import json;print(json.load(open('manifiesto.json',encoding='utf-8-sig'))['version'])")
+          echo "$v" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$'
+          sha256sum -c huellas.sha256
+          gh release create "v$v" Instalar-MiAntivirus.exe paquete.zip manifiesto.json manifiesto.firma huellas.sha256 --target main --latest --title "MiAntivirus $v" --notes-file notas.md
